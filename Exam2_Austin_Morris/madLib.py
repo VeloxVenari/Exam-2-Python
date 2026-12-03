@@ -38,6 +38,7 @@ def generate_mad_libs(filename, storyline):
         placeholder_count = storyline.count("BB")
         responses_count = len(responses)
         if responses_count == placeholder_count:
-            pass
+            for i in responses:
+                storyline = .replace
         else:
             print("Error: The number of inputs does not match the number of placeholders in the story.")
