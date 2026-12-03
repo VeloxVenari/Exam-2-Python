@@ -36,4 +36,5 @@ def generate_mad_libs(filename, storyline):
             responses = infile.read().splitlines()
 
         placeholder_count = storyline.count("BB")
-        
+        responses_count = len(responses)
+        if responses_count == placeholder_count
