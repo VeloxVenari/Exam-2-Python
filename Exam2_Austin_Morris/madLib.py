@@ -1,3 +1,7 @@
-collect_user_inputs =
+"""
+This program generates a mad lib style story with inputs from the user
 
-generate_mad_libs =
+Author Austin Morris
+Date: December 3 2026
+"""
+def collect_user_inputs(storyline, prompts):
