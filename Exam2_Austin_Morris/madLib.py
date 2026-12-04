@@ -17,17 +17,17 @@ def collect_user_inputs(filename, prompts):
     """
     with open(filename, "w") as outfile:
         for prompt in prompts:
-            resposne = input(f"Please enter a {prompt}: ")
-            outfile.write(resposne + "\n")
+            response = input(f"Please enter a {prompt}: ")
+            outfile.write(response + "\n")
 
 
 def generate_mad_libs(filename, storyline):
         """
-        takes user respose and generates the story
+        takes user response and generates the story
 
         Parameters
         filename contains responses
-        storyline contains placholders for the story
+        storyline contains placeholders for the story
         
         returns
         nothing
